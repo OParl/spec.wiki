@@ -14,10 +14,10 @@ OParl wird JSON verwenden. Eine Teilmenge von JSON ist JSON-LD, d.h. JSON-LD-Dok
 
 JSON-LD 1.0 - A JSON-based Serialization for Linked Data
 
-W3C Last Call Working Draft, 11 April 2013
+* W3C Last Call Working Draft, 11 April 2013,
 http://www.w3.org/TR/json-ld-syntax/
 
-W3C Editor's Draft, enthält Änderungen gegenüber Last Call Working Draft
+* W3C Editor's Draft, enthält Änderungen gegenüber Last Call Working Draft,
 https://dvcs.w3.org/hg/json-ld/raw-file/default/spec/latest/json-ld/index.html
 
 ## Offene Punkte
