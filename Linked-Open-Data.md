@@ -33,4 +33,5 @@ Quelle: http://json-ld.org/requirements/latest/#structured-data
 ## Offene Punkte
 
 * [[https://github.com/OParl/specs/issues/10]]
+* [[https://github.com/OParl/specs/issues/12]]
 * [[https://github.com/OParl/specs/issues/18]]
