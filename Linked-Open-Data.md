@@ -30,6 +30,12 @@ Ein inkrementeller Ansatz wird auch von der Linked Data Szene gewünscht:
 
 Quelle: http://json-ld.org/requirements/latest/#structured-data
 
+## Empfohlene Lektüre
+
+* Linked Data: Evolving the Web into a Global Data Space,
+Tom Heath und Christian Bizer, 
+[[http://linkeddatabook.com]]
+
 ## Offene Punkte
 
 * [[https://github.com/OParl/specs/issues/10]]
