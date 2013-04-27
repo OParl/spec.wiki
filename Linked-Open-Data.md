@@ -42,7 +42,7 @@ Die wesentliche Frage ist: Führt die Notwendigkeit der Umwandlung zwischen "_:1
 
 Der erwartete Nutzen besteht darin, dass
 * bereits _Linked_ Open Data über OParl angeboten werden _kann_, dies aber nicht gemacht werden _muss_. 
-* erhebliche spätere Änderungen sowohl auf Server-, als auch auf Client-Seite vermieden werden können. Diese Änderungen würden eine spätere Erweiterung auf Linked Open Data möglicherweise erheblich erschweren.
+* erhebliche spätere Änderungen sowohl auf Server-, als auch auf Client-Seite vermieden werden können. Diese Änderungen würden eine spätere Erweiterung auf Linked Open Data möglicherweise behindern.
 
 Die zu erwartenden "Probleme" sollten geringfügig sein. Technisch ist die Konkatenation mit der konstanten Zeichenkette "_:" sowohl auf dem Server als auch auf dem Client trivial. Dies gilt aber auch für die Zerlegung von "_:12345". Eine Unterscheidung zwischen IRI und blank node kann durch Vergleich des ersten Zeichens mit "_" erfolgen. Die Lesbarkeit durch Menschen mag auch etwas beeinträchtigt sein, aber JSON ist primär für maschinelle Verarbeitung gedacht. 
 
