@@ -41,7 +41,7 @@ Hierbei muss insbesondere der Umgang mit @id genauer durchdacht werden. Es kann 
 Die wesentliche Frage ist: Führt die Notwendigkeit der Umwandlung zwischen "_:12345" und "12345" zu Problemen, die größer sind als der zu erwartende Nutzen?
 
 Der erwartende Nutzen besteht darin, dass
-* bereits _Linked_ Open Data über Oarl angeboten werden _kann_, dies aber nicht gemacht werden _muss_. 
+* bereits _Linked_ Open Data über OParl angeboten werden _kann_, dies aber nicht gemacht werden _muss_. 
 * erhebliche spätere Änderungen sowohl auf Server-, als auch auf Client-Seite vermieden werden können. Diese Änderungen würden eine spätere Erweiterung auf Linked Open Data möglicherweise erheblich erschweren.
 
 ## Empfohlene Lektüre
