@@ -44,6 +44,10 @@ Der erwartende Nutzen besteht darin, dass
 * bereits _Linked_ Open Data über OParl angeboten werden _kann_, dies aber nicht gemacht werden _muss_. 
 * erhebliche spätere Änderungen sowohl auf Server-, als auch auf Client-Seite vermieden werden können. Diese Änderungen würden eine spätere Erweiterung auf Linked Open Data möglicherweise erheblich erschweren.
 
+Die zu erwartenden "Probleme" sollten geringfügig sein. Technisch ist die Konkatenation mit der konstanten Zeichenkette "_:" sowohl auf dem Server als auch auf dem Client trivial. Dies gilt aber auch für die Zerlegung von "_:12345". Eine Unterscheidung zwischen IRI und blank node kann durch Vergleich des ersten Zeichens mit "_" erfolgen. Die Lesbarkeit durch Menschen mag auch etwas beeinträchtigt sein, aber JSON ist primär für maschinelle Verarbeitung gedacht. 
+
+Eine weitere Frage betrifft eventuelle Auswirkungen auf die Performance. Die zu übertragende Datenmenge wird etwas größer und die oben angegebenen String-Operationen erfordern etwas Rechenzeit. Die potentiell größten Auswirkungen sind hier auf mobilen Geräten zu erwarten.
+
 ## Empfohlene Lektüre
 
 * Linked Data: Evolving the Web into a Global Data Space,
