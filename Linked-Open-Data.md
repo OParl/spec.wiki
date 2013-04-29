@@ -36,7 +36,13 @@ Für Oparl wird dieses Vorgehen überlegt:
 2. Modifikation bzw. Ergänzung, so dass @id verwendet wird
 3. Ergänzung von @context
 
-Hierbei muss insbesondere der Umgang mit @id genauer durchdacht werden. Es kann nicht vorausgesetzt werden, dass _jede_ Körperschaft für _alle_ über OParl ausgelieferten JSON Dokumente bereits jetzt eine IRI angeben kann. Deshalb müssen hier auch Identifikatoren angegeben werden können, die weltweit nicht eindeutig sind, sondern nur innerhalb der Körperschaft für die jeweilige Dokumentart. Dazu können die sogenannte "blank nodes" verwendet werden. Die Notation ist z.B. "_:12345" mit dem unterscheidenden Bestandteil "12345".
+Hierbei muss insbesondere der Umgang mit @id genauer durchdacht werden. Es kann nicht vorausgesetzt werden, dass _jede_ Körperschaft für _alle_ über OParl ausgelieferten JSON Dokumente bereits jetzt eine IRI angeben kann. Deshalb müssen hier auch Identifikatoren angegeben werden können, die weltweit nicht eindeutig sind, sondern nur innerhalb der Körperschaft für die jeweilige Dokumentart.
+
+### Blank Nodes
+
+[Die Ausführungen in diesem Abschnitt sind sehr wahrscheinlich nicht mehr von Bedeutung. Denn nach der Diskussion in https://github.com/OParl/specs/issues/10 ist klar, _dass_ grundsätzlich weltweit eindeutige IRIs verwendet werden _können_.]
+
+Für weltweit nicht eindeutige Identifikatoren können sogenannte "blank nodes" verwendet werden. Die Notation ist z.B. "_:12345" mit dem unterscheidenden Bestandteil "12345".
 
 Die wesentliche Frage ist: Führt die Notwendigkeit der Umwandlung zwischen "_:12345" und "12345" zu Problemen, die größer sind als der zu erwartende Nutzen?
 
