@@ -60,6 +60,10 @@ Eine weitere Frage betrifft eventuelle Auswirkungen auf die Performance. Die zu 
 Tom Heath und Christian Bizer, 
 [[http://linkeddatabook.com]]
 
+Best Practices for Publishing Linked Data,
+W3C Note 18 April 2013,
+https://dvcs.w3.org/hg/gld/raw-file/default/bp/index.html
+
 ## Offene Punkte
 
 * [[https://github.com/OParl/specs/issues/10]]
