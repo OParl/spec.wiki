@@ -43,11 +43,13 @@ Hierbei muss insbesondere der Umgang mit @id genauer durchdacht werden. Nach let
 
 Es ist möglicherweise sinnvoll, für OParl _einen_ Kontext für alle JSON-Dokumente zur Verfügung zu stellen:
 > http://oparl.de/contexts/oparl.jsonld
+
 (Versionierung muss hier noch ergänzt werden)
 
 Dieser kann dann durch eine Referenz in @context oder in einem http-"Link"-Header angegeben werden:
 
 > Link: <http://oparl.de/contexts/oparl.jsonld>; rel="http://www.w3.org/ns/json-ld#context"; type="application/ld+json"
+
 (Siehe http://json-ld.org/spec/latest/json-ld/#interpreting-json-as-json-ld)
 
 ### Blank Nodes
