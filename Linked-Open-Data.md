@@ -30,13 +30,13 @@ Ein inkrementeller Ansatz wird auch von der Linked Data Szene gewünscht:
 
 Quelle: http://json-ld.org/requirements/latest/#structured-data
 
-Für Oparl wird dieses Vorgehen überlegt:
+Für OParl wird dieses Vorgehen überlegt:
 
 1. Ergänzung von @type
 2. Modifikation bzw. Ergänzung, so dass @id verwendet wird
 3. Ergänzung von @context
 
-Hierbei muss insbesondere der Umgang mit @id genauer durchdacht werden. Es kann nicht vorausgesetzt werden, dass _jede_ Körperschaft für _alle_ über OParl ausgelieferten JSON Dokumente bereits jetzt eine IRI angeben kann. Deshalb müssen hier auch Identifikatoren angegeben werden können, die weltweit nicht eindeutig sind, sondern nur innerhalb der Körperschaft für die jeweilige Dokumentart.
+Hierbei muss insbesondere der Umgang mit @id genauer durchdacht werden. Nach letztem Diskussions-Stand kann vorausgesetzt werden, dass _jede_ Körperschaft für _alle_ über OParl ausgelieferten JSON Dokumente bereits jetzt eine IRI angeben kann. Deshalb muss der Fall _nicht_ berücksichtigt werden, dass hier auch Identifikatoren angegeben werden können, die weltweit nicht eindeutig sind, sondern nur innerhalb der Körperschaft für die jeweilige Dokumentart.
 
 ### Blank Nodes
 
