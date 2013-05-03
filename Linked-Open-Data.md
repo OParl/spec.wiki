@@ -64,6 +64,10 @@ Dieser kann dann durch eine Referenz in @context oder in einem http-"Link"-Heade
 
 (Siehe http://json-ld.org/spec/latest/json-ld/#interpreting-json-as-json-ld)
 
+## RDF ohne Anstrengung
+
+JSON-LD Konformität ist, wie oben demonstriert, nahezu mühelos zu erreichen. Mit dem gleichen Aufwand können aber auch JSON-LD Dokumente generiert werden, die zusätzlich eine _automatische_ Umwandlung in RDF ermöglichen. Damit ist dann die Brücke zwischen der Welt der Web-Technologien und der Welt der semantischen Technologien gebaut - und die RIS-Systeme müssen sich dazu noch nicht einmal mit der letzteren befassen !
+
 ### Blank Nodes
 
 [Die Ausführungen in diesem Abschnitt sind sehr wahrscheinlich nicht mehr von Bedeutung. Denn nach der Diskussion in https://github.com/OParl/specs/issues/10 ist klar, _dass_ grundsätzlich weltweit eindeutige IRIs verwendet werden _können_. Und sogar wenn dies nicht der Fall wäre gäbe es eine einfachere Lösung.]
