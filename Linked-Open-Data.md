@@ -64,6 +64,10 @@ Tom Heath und Christian Bizer,
 W3C Note 18 April 2013,
 https://dvcs.w3.org/hg/gld/raw-file/default/bp/index.html
 
+* On Using JSON-LD to Create Evolvable RESTful Services, Markus Lanthaler and Christian Gütl,
+Proceedings of the 3rd International Workshop on RESTful Design (WS-REST 2012) at WWW2012,
+http://m.lanthi.com/jsonld4rest-paper (Link zu PDF-Datei)
+
 ## Offene Punkte
 
 * [[https://github.com/OParl/specs/issues/10]]
