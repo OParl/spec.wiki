@@ -36,6 +36,18 @@ Für OParl wird dieses Vorgehen überlegt:
 2. Modifikation bzw. Ergänzung, so dass @id verwendet wird
 3. Ergänzung von @context
 
+### @type
+
+z.B.
+
+> "@type":"oparl:person"
+
+oder
+
+> "@type":"person"
+
+mit entsprechendem Inhalt im Kontext, der "person" auf "oparl:person" und "oparl" auf "http://oparl.de/noch_zu_definieren/person" abbildet.
+
 ### @id
 Hierbei muss insbesondere der Umgang mit @id genauer durchdacht werden. Nach letztem Diskussions-Stand kann vorausgesetzt werden, dass _jede_ Körperschaft für _alle_ über OParl ausgelieferten JSON Dokumente bereits jetzt eine IRI angeben kann. Deshalb muss der Fall _nicht_ berücksichtigt werden, dass hier auch Identifikatoren angegeben werden können, die weltweit nicht eindeutig sind, sondern nur innerhalb der Körperschaft für die jeweilige Dokumentart.
 
