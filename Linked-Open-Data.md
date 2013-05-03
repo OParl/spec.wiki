@@ -40,7 +40,7 @@ Hierbei muss insbesondere der Umgang mit @id genauer durchdacht werden. Es kann 
 
 ### Blank Nodes
 
-[Die Ausführungen in diesem Abschnitt sind sehr wahrscheinlich nicht mehr von Bedeutung. Denn nach der Diskussion in https://github.com/OParl/specs/issues/10 ist klar, _dass_ grundsätzlich weltweit eindeutige IRIs verwendet werden _können_.]
+[Die Ausführungen in diesem Abschnitt sind sehr wahrscheinlich nicht mehr von Bedeutung. Denn nach der Diskussion in https://github.com/OParl/specs/issues/10 ist klar, _dass_ grundsätzlich weltweit eindeutige IRIs verwendet werden _können_. Und sogar wenn dies nicht der Fall wäre gäbe es eine einfachere Lösung.]
 
 Für weltweit nicht eindeutige Identifikatoren können sogenannte "blank nodes" verwendet werden. Die Notation ist z.B. "_:12345" mit dem unterscheidenden Bestandteil "12345".
 
