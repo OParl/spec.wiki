@@ -3,6 +3,7 @@
 Dieses Beispiel ist noch nicht fertig!
 
     "@context" {
+    "foaf": "http://xmlns.com/foaf/0.1/"
     "oparl": "http://oparl.de/oparl/0.1/",
     "xsd": "http://www.w3.org/2001/XMLSchema",
 
@@ -27,10 +28,14 @@ Dieses Beispiel ist noch nicht fertig!
       "@type": "xsd:dateTime"
     },
 
-    "description": 
+    "description": {
       "@id": ???,
       "@type": "xsd:string"
     },
+
+    "email": {
+       "@type": "foaf:mbox"
+    }
 
     "id": {
       "@id": ???,
