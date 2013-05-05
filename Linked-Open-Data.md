@@ -51,7 +51,7 @@ mit entsprechendem Inhalt im Kontext, der "person" auf "oparl:person" und "oparl
 ### @id
 Hierbei muss insbesondere der Umgang mit @id genauer durchdacht werden. Nach letztem Diskussions-Stand kann vorausgesetzt werden, dass _jede_ Körperschaft für _alle_ über OParl ausgelieferten JSON Dokumente bereits jetzt eine IRI angeben kann. Deshalb muss der Fall _nicht_ berücksichtigt werden, dass hier auch Identifikatoren angegeben werden können, die weltweit nicht eindeutig sind, sondern nur innerhalb der Körperschaft für die jeweilige Dokumentart.
 
-### @context
+### [[@context]]
 
 Es ist möglicherweise sinnvoll, für OParl _einen_ Kontext für alle JSON-Dokumente zur Verfügung zu stellen:
 > http://oparl.de/contexts/oparl.jsonld
