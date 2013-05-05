@@ -5,7 +5,8 @@ Dieses Beispiel ist noch nicht fertig!
     "@context" {
     "foaf": "http://xmlns.com/foaf/0.1/"
     "oparl": "http://oparl.de/oparl/0.1/",
-    "xsd": "http://www.w3.org/2001/XMLSchema",
+    "dc": "http://purl.org/dc/terms/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
 
     "agendaitem": "oparl:agendaitem",
     "body": "oparl:body",
@@ -43,7 +44,7 @@ Dieses Beispiel ist noch nicht fertig!
     },
 
     "last_modified": {
-      "@id": ???,
+      "@id": "dc:modified",
       "@type": "xsd:dateTime"
     },
 
@@ -76,6 +77,8 @@ Dieses Beispiel ist noch nicht fertig!
       "@id": "paper",
       "@type": "@id"
     },
+
+    "sex": "foaf:gender",
 
     "sum": {
       "@id": ???,
