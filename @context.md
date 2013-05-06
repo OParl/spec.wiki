@@ -157,7 +157,7 @@ Dieses Beispiel ist noch nicht fertig!
         "id": "7",
         "name": "Finanzausschuss",
         "short_name": "FA",
-        "body": "1",
+        "body": "1", // link
         "last_modified": "2012-08-16T14:05:27+02:00"
     }
 
@@ -167,7 +167,7 @@ Dieses Beispiel ist noch nicht fertig!
 
         "id": "3000",
         "name": "3000.pdf",
-        "mime_type": "application/pdf",
+        "mime_type": "application/pdf", // vermeidbar?
         "date": "2013-01-04T07:54:13+01:00",
         "last_modified": "2013-01-04T07:54:13+01:00",
         "sha1_checksum": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
@@ -182,8 +182,8 @@ Dieses Beispiel ist noch nicht fertig!
 
         "description": "Honschaftsstraße 312, 51061 Köln",
         "geometry": {
-            "type": "Point", // welches Schema??
-            "coordinates": [7.03291, 50.98249]
+            "type": "Point", // welches Schema? 
+            "coordinates": [7.03291, 50.98249] // weshalb an anderer Stelle lat und lon?
         },
         "last_modified": "2013-02-14T14:05:27+01:00"
     }
@@ -198,12 +198,12 @@ Dieses Beispiel ist noch nicht fertig!
         "end": "2013-01-04T12:00:00+01:00",
         "address": "Rathaus, Raum 136",
         "sequence_number": 1,
-        "committees": ["STA"],
+        "committees": ["STA"], // link
         "people": ["1000", "1001"],
-        "invitation": "0001/2013",
-        "result_minutes": "0002/2013",
-        "verbatim_minutes": "0003/2013",
-        "attachments": [
+        "invitation": "0001/2013", // link
+        "result_minutes": "0002/2013", // link
+        "verbatim_minutes": "0003/2013", // link
+        "attachments": [ // links
             "0004/2013",
             "0005/2013"
         ],
@@ -216,7 +216,7 @@ Dieses Beispiel ist noch nicht fertig!
 
         "id": "15",
         "name": "SPD",
-        "body": "1",
+        "body": "1", // link
         "last_modified": "2012-08-16T14:05:27+02:00"
     }
 
@@ -245,18 +245,18 @@ Dieses Beispiel ist noch nicht fertig!
         "committees": ["STA"],
         "creators": [
             {
-                "typ": "Organisation", // ???
+                "typ": "Organisation", // = @type ? dann klein
                 "id": "2000" // link
             },
             {
-                "typ": "Person", // ???
+                "typ": "Person", = @type ? dann klein
                 "id": "1000" // link
             }
         ],
         "consultations": [
             {
                 "meeting": "3271",
-                "agendaitem": "3.1.2",
+                "agendaitem": "3.1.2", // link
                 "role": "Federführende Beratung"
             }
         ],
