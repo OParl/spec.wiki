@@ -94,6 +94,11 @@ Tom Heath und Christian Bizer,
 W3C Note 18 April 2013,
 https://dvcs.w3.org/hg/gld/raw-file/default/bp/index.html
 
+* Cookbook for Open Government Linked Data, 
+Bernadette Hyland, Boris Villazón Terrazas, 
+"This wiki page is a W3C Note supporting the Working Group's deliverable for the related Recommendation Track document, outlined in the W3C Government Linked Data Working Group Charter", 
+http://www.w3.org/2011/gld/wiki/Linked_Data_Cookbook
+
 * On Using JSON-LD to Create Evolvable RESTful Services, Markus Lanthaler and Christian Gütl,
 Proceedings of the 3rd International Workshop on RESTful Design (WS-REST 2012) at WWW2012,
 http://m.lanthi.com/jsonld4rest-paper (Link zu PDF-Datei)
