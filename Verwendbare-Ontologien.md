@@ -30,7 +30,7 @@ http://www.w3.org/wiki/GeoInfo
 (https://github.com/OParl/specs/issues/29)
 
 Data Catalog Vocabulary (DCAT),
-W3C Working Draft 12 March 2013,
+W3C Recommendation 16 January 2014,
 http://www.w3.org/TR/vocab-dcat/
 (https://github.com/OParl/specs/issues/28)
 
