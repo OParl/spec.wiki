@@ -91,8 +91,8 @@ Tom Heath und Christian Bizer,
 [[http://linkeddatabook.com]]
 
 * Best Practices for Publishing Linked Data,
-W3C Note 18 April 2013,
-https://dvcs.w3.org/hg/gld/raw-file/default/bp/index.html
+W3C Working Group Note 09 January 2014
+http://www.w3.org/TR/ld-bp/
 
 * Cookbook for Open Government Linked Data, 
 Bernadette Hyland, Boris Villazón Terrazas, 
