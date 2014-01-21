@@ -1,6 +1,6 @@
-An organization ontology, 
-W3C Working Draft 23 October 2012, 
-http://www.w3.org/TR/2012/WD-vocab-org-20121023/
+The Organization Ontology, 
+W3C Recommendation 16 January 2014, 
+http://www.w3.org/TR/vocab-org/
 (https://github.com/OParl/specs/issues/23)
 
 SKOS (Simple Knowledge Organization System), http://www.w3.org/TR/skos-primer/
