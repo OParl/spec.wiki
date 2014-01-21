@@ -18,9 +18,6 @@ JSON-LD 1.0 - A JSON-based Serialization for Linked Data
 W3C Recommendation 16 January 2014,
 http://www.w3.org/TR/json-ld/
 
-* W3C Editor's Draft, enthält Änderungen gegenüber Last Call Working Draft,
-http://json-ld.org/spec/latest/json-ld/
-
 ## Inkrementeller Ansatz
 
 Ein inkrementeller Ansatz wird auch von der Linked Data Szene gewünscht:
