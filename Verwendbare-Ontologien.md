@@ -11,7 +11,7 @@ http://htmlpreview.github.io/?https://github.com/fraunhoferfokus/ogd-metadata/bl
 
 vCard Ontology
 For describing People and Organisations
-W3C First Public Working Draft 2 May 2013
+W3C Working Draft 24 September 2013
 http://www.w3.org/TR/vcard-rdf/
 (https://github.com/OParl/specs/issues/38)
 
