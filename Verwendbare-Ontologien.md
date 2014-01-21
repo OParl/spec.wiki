@@ -9,9 +9,9 @@ SKOS (Simple Knowledge Organization System), http://www.w3.org/TR/skos-primer/
 OGD Metadata
 http://htmlpreview.github.io/?https://github.com/fraunhoferfokus/ogd-metadata/blob/master/OGPD_JSON_Schema.html
 
-vCard Ontology
-For describing People and Organisations
-W3C Working Draft 24 September 2013
+vCard Ontology,
+For describing People and Organisations,
+W3C Working Draft 24 September 2013,
 http://www.w3.org/TR/vcard-rdf/
 (https://github.com/OParl/specs/issues/38)
 
