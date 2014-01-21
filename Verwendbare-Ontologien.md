@@ -16,6 +16,8 @@ http://www.w3.org/TR/vcard-rdf/
 (https://github.com/OParl/specs/issues/38)
 
 FOAF (Friend of a Friend):
+FOAF Vocabulary Specification 0.99,
+Namespace Document 14 January 2014 - Paddington Edition,
 http://xmlns.com/foaf/spec/
 (https://github.com/OParl/specs/issues/38)
 
