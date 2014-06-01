@@ -1,6 +1,6 @@
 Die Spezifikation sieht an einigen Stellen Vokabulare zur Klassifikation von Objekten vor. Mittelfristig, das heißt nach Fertigstellung der Spezifikaiton Version 1.0, sollte eine Standardisierung dieses Vokabulars angegangen werden.
 
-Zur Klassifizierung könnte OParl selbst Sammlungen von skos:Concept Objekten bereit stellen.
+Zur Klassifizierung könnte OParl selbst Sammlungen von [skos:Concept](http://www.w3.org/TR/2009/REC-skos-reference-20090818/#concepts) Objekten bereit stellen.
 
 Diese Seite ist eine Notizensammlung darüber, welche Vokabulare benötigt werden könnten.
 
