@@ -8,6 +8,6 @@ Diese Seite ist eine Notizensammlung darüber, welche Vokabulare benötigt werde
 
 In der Praxis sind zwei Arten von Gruppierungen besonders wichtig, weshalb es hilfreich sein könnte, diese mittels skos:Concept identifizieren zu können:
 
-* Fraktionen: Also politische Gruppierungen, die in Parlamenten und Gremien häufig gemeinsam abstimmen.
-* Ausschüsse: Fachgremien, die beispielsweise Vorlagen beraten und dem Parlament eine Beschlussempfehlung geben
+* **Fraktionen**: politische Gruppierungen, die in Parlamenten und Gremien häufig gemeinsam abstimmen.
+* **Ausschüsse**: Fachgremien, die beispielsweise Vorlagen beraten und dem Parlament eine Beschlussempfehlung geben
 
