@@ -61,15 +61,6 @@ Denkbar ist, dass OParl für die Klassifizierung von Drucksachen nur grobe Kateg
             "skos:definition": "Eine Drucksache, die von einer Fraktion oder einer Gruppe von Abgeordneten erstellt wurde. Mit dem Antrag wird das Parlament aufgefordert, etwas Bestimmtes zu beschließen."
         },
         {
-            "@id": "http://vocab.oparl.org/papertypes#urgentrequest",
-            "@type": "skos:Concept",
-            "skos:prefLabel": {
-                "@language": "de",
-                "@value": "Dringlichkeitsantrag"
-            },
-            "skos:definition": "Ein Antrag, der vorrangig vor anderen Anträgen und Drucksachen zu behandeln ist."
-        },
-        {
             "@id": "http://vocab.oparl.org/papertypes#question",
             "@type": "skos:Concept",
             "skos:prefLabel": {
