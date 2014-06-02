@@ -95,6 +95,15 @@ Denkbar ist, dass OParl für die Klassifizierung von Drucksachen nur grobe Kateg
                 "@value": "Mitteilung"
             },
             "skos:definition": "Eine Drucksache, die von der Regierung oder Verwaltung erstellt wurde. Sie enthält Informationen an das Parlament oder an Gremien des Parlaments."
+        },
+        {
+            "@id": "http://vocab.oparl.org/papertypes#draftresolution",
+            "@type": "skos:Concept",
+            "skos:prefLabel": {
+                "@language": "de",
+                "@value": "Beschlussvorlage"
+            },
+            "skos:definition": "Eine Drucksache, die einen Entwurf eines Beschlusses enthält, der vom Parlament oder einem parlamentarischen Gremium gefasst werden soll."
         }
     ]
 }
