@@ -27,3 +27,75 @@ Denkbar ist, dass OParl für die Klassifizierung von Drucksachen nur grobe Kateg
 
 ## Klassifizierung von Mitgliedschaften (oparl:Membership)
 
+## JSON-LD Beispiel
+
+**Arten von Drucksachen**
+
+```json
+{
+    "@context": {
+        "skos": "http://www.w3.org/2004/02/skos/core#"
+    },
+    "@id": "http://vocab.oparl.org/papertypes",
+    "@graph": [
+        {
+            "@id": "http://vocab.oparl.org/papertypes#paper",
+            "@type": "skos:Concept",
+            "skos:prefLabel": {
+                "@language": "de",
+                "@value": "Drucksache"
+            },
+            "skos:altLabel": {
+                "@language": "de",
+                "@value": "Vorlage"
+            },
+            "skos:definition": "Eine nicht näher definierte Drucksache"
+        },
+        {
+            "@id": "http://vocab.oparl.org/papertypes#request",
+            "@type": "skos:Concept",
+            "skos:prefLabel": {
+                "@language": "de",
+                "@value": "Antrag"
+            },
+            "skos:definition": "Eine Drucksache, die von einer Fraktion oder einer Gruppe von Abgeordneten erstellt wurde. Mit dem Antrag wird das Parlament aufgefordert, etwas Bestimmtes zu beschließen."
+        },
+        {
+            "@id": "http://vocab.oparl.org/papertypes#urgentrequest",
+            "@type": "skos:Concept",
+            "skos:prefLabel": {
+                "@language": "de",
+                "@value": "Dringlichkeitsantrag"
+            },
+            "skos:definition": "Ein Antrag, der vorrangig vor anderen Anträgen und Drucksachen zu behandeln ist."
+        },
+        {
+            "@id": "http://vocab.oparl.org/papertypes#question",
+            "@type": "skos:Concept",
+            "skos:prefLabel": {
+                "@language": "de",
+                "@value": "Anfrage"
+            },
+            "skos:definition": "Eine Drucksache, die von einer Fraktion oder einer Gruppe von Abgeordneten erstellt wurde. Sie enthält eine oder mehrere Fragen an die Regierung oder Verwaltung."
+        },
+        {
+            "@id": "http://vocab.oparl.org/papertypes#response",
+            "@type": "skos:Concept",
+            "skos:prefLabel": {
+                "@language": "de",
+                "@value": "Antwort"
+            },
+            "skos:definition": "Eine Drucksache, mit der eine Anfrage beantwortet wird."
+        },
+        {
+            "@id": "http://vocab.oparl.org/papertypes#bulletin",
+            "@type": "skos:Concept",
+            "skos:prefLabel": {
+                "@language": "de",
+                "@value": "Mitteilung"
+            },
+            "skos:definition": "Eine Drucksache, die von der Regierung oder Verwaltung erstellt wurde. Sie enthält Informationen an das Parlament oder an Gremien des Parlaments."
+        }
+    ]
+}
+```
