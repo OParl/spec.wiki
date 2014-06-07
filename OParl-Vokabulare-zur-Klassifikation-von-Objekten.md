@@ -11,6 +11,8 @@ In der Praxis sind zwei Arten von Gruppierungen besonders wichtig, weshalb es hi
 * **Fraktionen**: politische Gruppierungen, die in Parlamenten und Gremien häufig gemeinsam abstimmen.
 * **Ausschüsse**: Fachgremien, die beispielsweise Vorlagen beraten und dem Parlament eine Beschlussempfehlung geben
 
+Gleichzeitig ist es durchaus denkbar, dass für diese beiden grundlegenden Arten von Gruppierungen in Zukunft separate oparl-Klassen definiert werden - die dann Unterklassen von "oparl:Organization" würden.
+
 ## Klassifizierung von Drucksachen (oparl:Paper)
 
 Hier scheinen auf den ersten Blick große Ähnlichkeiten zwischen den Parlamenten zu bestehen. Auf den zweiten Blick entpuppen sich die Bezeichnungen als häufig im Detail unterschiedlich.
@@ -108,3 +110,5 @@ TODO: Das obige Beispiel kann vereinfacht werden durch Angabe der Standardsprach
 TODO: Zudem sollte auch "skos:definition" ein Sprach-Tag erhalten, was ebenfalls über den Kontext funktioniert.
 
 TODO: Das bisherige Beispiel (Kontext, aber nur rudimentär) illustriert auch eine Problematik bezüglich der Anforderungen an Clients. Diese müssen auch auch teilweise oder vollständig expandierte JSON-LD Dokumente verarbeiten können.
+
+TODO: Die hierarchische Beziehung zwischen den Arten von Drucksachen kann mittels weiterer SKOS-Eigenschaften abgebildet werden.
