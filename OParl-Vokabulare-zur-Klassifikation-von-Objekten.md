@@ -1,3 +1,7 @@
+Der Inhalt dieser Seite entstammt einer Zeit in der OParl noch auf JSON-LD basierte und SKOS verwendet hatte. Die Seite https://github.com/OpenGovLD/specs/wiki/skos:ConceptScheme-and-skos:Concept wird weiter gepflegt und es gibt dieses separate Projekt https://github.com/OpenGovLD/skos
+
+***
+
 Die Spezifikation sieht an einigen Stellen Vokabulare zur Klassifikation von Objekten vor. Mittelfristig, das heißt nach Fertigstellung der Spezifikation Version 1.0, sollte eine Standardisierung dieses Vokabulars angegangen werden.
 
 Zur Klassifizierung könnte OParl selbst Sammlungen von [skos:Concept](http://www.w3.org/TR/2009/REC-skos-reference-20090818/#concepts) Objekten bereit stellen.
