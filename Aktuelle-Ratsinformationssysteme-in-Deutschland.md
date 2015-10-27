@@ -1,4 +1,4 @@
-## Ratsinformationssysteme in deutschen Großstädten
+## Ratsinformationssysteme in Großstädten
 
 
 Stadt                 | Einwohner | System           | Crawler erlaubt | URL
